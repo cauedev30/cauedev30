@@ -1,38 +1,38 @@
 ## Cauê Franco
 
-**AI Full Stack Engineer.** Construo agentes de LLM e o produto inteiro em volta deles: back-end, interface, integrações e deploy.
-Atualmente na **GeniAI**.
+**AI Full Stack Engineer.** I build LLM agents and the whole product around them: back end, interface, integrations and deployment.
+Currently at **GeniAI**.
 
-### O que eu faço
+### What I do
 
-Desenvolvo com workflow agêntico como método, não como atalho: fecho um harness em volta do modelo (skills, hooks, guardrails, evals e contexto versionado) para entregar sistemas observáveis, manuteníveis e prontos para escalar, com cada decisão técnica ligada ao planejamento do projeto e a um resultado de negócio.
+I use an agentic workflow as a method, not a shortcut: I build a harness around the model (skills, hooks, guardrails, evals and versioned context) to ship systems that are observable, maintainable and ready to scale, with every technical decision tied to the project plan and to a business outcome.
 
-### Projetos
+### Projects
 
-**Agente de atendimento no WhatsApp** `código fechado`\
-Construí de ponta a ponta um agente LLM que identifica o cliente, abre o ticket e responde com grounding em uma base de conhecimento curada. Entende áudio e imagem do cliente. A triagem, que era manual, passou a ser 100% automática. Organizei os tickets em kanban e fiz um painel de monitoramento e indicadores.
+**WhatsApp customer service agent** `closed source`\
+Built end to end an LLM agent that identifies the customer, opens the ticket and answers grounded in a curated knowledge base. It understands customer audio and images. Triage, which used to be manual, is now 100% automated. I organized the tickets in a kanban board and built a monitoring and metrics dashboard.
 
-**Automação de provisionamento no Chatwoot** `código fechado`\
-Uma automação idempotente e parametrizada que cria usuário, times, regras e inboxes em cerca de 20 contas no Chatwoot, de uma rede de franquias de saúde. Confere banco e Chatwoot antes de escrever.
+**Chatwoot provisioning automation** `closed source`\
+An idempotent, parameterized automation that creates users, teams, rules and inboxes across about 20 Chatwoot accounts for a healthcare franchise network. It checks the database and Chatwoot before writing anything.
 
-**Site de pedidos para restaurante** `código fechado` `freelance`\
-Next.js no edge da Cloudflare, com painel autenticado, organizando os pedidos e otimizando o fluxo de trabalho.
+**Restaurant ordering website** `closed source` `freelance`\
+Next.js on the Cloudflare edge, with an authenticated dashboard that organizes orders and streamlines the workflow.
 
-**Plataforma de governança de contratos** `código fechado` `produto interno`\
-Gestão de contratos de aluguel com extração de dados via LLM, RLS e TDD.
+**Contract governance platform** `closed source` `internal product`\
+Rental contract management with LLM-based data extraction, RLS and TDD.
 
-### Foco atual
+### Current focus
 
-- Arquitetura de modelos agênticos
-- MCP e tool use
-- Desenvolvimento assistido por IA, seguindo a arquitetura do projeto
+- Agentic model architecture
+- MCP and tool use
+- AI-assisted development that follows the project's architecture
 
 ### Stack
 
-**IA aplicada:** LLMs · RAG · embeddings e bancos de dados vetoriais · agentes e sistemas multiagentes · harness · function calling · MCP · prompt e context engineering · evals e controle de custo de tokens
+**Applied AI:** LLMs · RAG · embeddings and vector databases · agents and multi-agent systems · harness · function calling · MCP · prompt and context engineering · evals and token cost control
 
-**Back-end e full stack:** Python · FastAPI · SQLAlchemy · TypeScript · Node.js · React · Next.js · PostgreSQL (Supabase, RLS) · APIs REST e webhooks · Clean Architecture · Docker · Dokku · CI/CD com GitHub Actions · Pytest · Vitest · Playwright · Cloudflare Workers
+**Back end and full stack:** Python · FastAPI · SQLAlchemy · TypeScript · Node.js · React · Next.js · PostgreSQL (Supabase, RLS) · REST APIs and webhooks · Clean Architecture · Docker · Dokku · CI/CD with GitHub Actions · Pytest · Vitest · Playwright · Cloudflare Workers
 
-### Contato
+### Contact
 
 [LinkedIn](https://www.linkedin.com/in/cauefranco01/) · cauefranco01@gmail.com
