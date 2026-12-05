@@ -7,19 +7,12 @@ Currently at **GeniAI**.
 
 I use an agentic workflow as a method, not a shortcut: I build a harness around the model (skills, hooks, guardrails, evals and versioned context) to ship systems that are observable, maintainable and ready to scale, with every technical decision tied to the project plan and to a business outcome.
 
-### Projects
+### Background
 
-**WhatsApp customer service agent** `closed source`\
-Built end to end an LLM agent that identifies the customer, opens the ticket and answers grounded in a curated knowledge base. It understands customer audio and images. Triage, which used to be manual, is now 100% automated. I organized the tickets in a kanban board and built a monitoring and metrics dashboard.
-
-**Chatwoot provisioning automation** `closed source`\
-An idempotent, parameterized automation that creates users, teams, rules and inboxes across about 20 Chatwoot accounts for a healthcare franchise network. It checks the database and Chatwoot before writing anything.
-
-**Restaurant ordering website** `closed source` `freelance`\
-Next.js on the Cloudflare edge, with an authenticated dashboard that organizes orders and streamlines the workflow.
-
-**Contract governance platform** `closed source` `internal product`\
-Rental contract management with LLM-based data extraction, RLS and TDD.
+- Generative AI Engineer at GeniAI
+- Built end to end an LLM customer service agent on WhatsApp: triage, which used to be manual, is now 100% automated
+- Automated user, team and inbox provisioning across about 20 Chatwoot accounts of a healthcare franchise network
+- Built a restaurant ordering website on the Cloudflare edge, with an authenticated orders dashboard (freelance)
 
 ### Current focus
 
