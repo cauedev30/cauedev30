@@ -11,6 +11,7 @@ I use an agentic workflow as a method, not a shortcut: I build a harness around 
 
 - AI Full Stack Engineer at GeniAI
 - Built end to end an LLM customer service agent on WhatsApp: triage, which used to be manual, is now 100% automated
+- Built a WhatsApp agent that negotiates with a franchise network's overdue customers: negotiation, once done by hand, is now automated, with a human taking the sensitive cases
 - Automated user, team and inbox provisioning across about 20 Chatwoot accounts of a healthcare franchise network
 - Built a restaurant ordering website on the Cloudflare edge, with an authenticated orders dashboard (freelance)
 
